@@ -1,0 +1,28 @@
+## @file
+#
+#  Copyright (c) 2024, StarFive Technology Co., Ltd. All rights reserved.<BR>
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  DEC_SPECIFICATION              = 0x0001001A
+  PACKAGE_NAME                   = StarFive
+  PACKAGE_GUID                   = 017CD016-C9E4-4C99-8E6D-03A548036620
+  PACKAGE_VERSION                = 1.0
+
+[Includes]
+  Include
+
+[Guids]
+  gStarFiveTokenSpaceGuid = { 0xA075E119, 0x801F, 0x48CF, { 0x95, 0xC2, 0xB8, 0x4D, 0x18, 0x1B, 0x1D, 0x1F }}
+  gStarFiveEmacNetNonDiscoverableDeviceGuid = { 0x714BC296, 0x68DC, 0x4A6A, { 0x98, 0x77, 0x8E, 0xEC, 0x73, 0xD9, 0xCF, 0xFA }}
+
+[PcdsFixedAtBuild.common]
+# EFI Variable Flash Offset
+  gStarFiveTokenSpaceGuid.PcdStarFiveFlashVarOffset|0x0|UINT32|0x00000001
+
+[Protocols]
+  gStarFiveSpiFlashProtocolGuid = { 0x43B64916, 0x6F09, 0x4185, { 0x9D, 0x4B, 0x26, 0x65, 0x8C, 0x03, 0xAB, 0xBC }}
+  gStarFiveDwMmcProtocolGuid = { 0x1D6DFDE5, 0x76A7, 0x4404, { 0x85, 0x74, 0x7A, 0xDF, 0x1A, 0x8A, 0xA2, 0x0D }}

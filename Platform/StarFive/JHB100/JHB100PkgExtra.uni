@@ -1,0 +1,12 @@
+// @file
+// JHB100 Package Extra Localized Strings and Content
+//
+// Copyright (c) 2024, StarFive Technology Co., Ltd. All rights reserved.<BR>
+//
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+//
+
+#langdef en-US "English"
+
+#string STR_PACKAGE_ABSTRACT      #language en-US "EDK2 firmware package for StarFive JHB100 RISC-V platform"
+#string STR_PACKAGE_DESCRIPTION   #language en-US "This EDK2 package provides support for building firmware on the StarFive JHB100 RISC-V SoC. It includes platform-specific definitions, flash layout, and essential UEFI boot services."

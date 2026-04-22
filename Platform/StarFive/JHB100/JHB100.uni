@@ -1,0 +1,11 @@
+// @file
+// JHB100 Localized Strings and Content
+//
+// Copyright (c) 2024, StarFive Technology Co., Ltd. All rights reserved.<BR>
+//
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+//
+
+#langdef en-US "English"
+
+#string STR_PACKAGE_DESCRIPTION   #language en-US "EDK2 firmware for StarFive JHB100 RISC-V SoC"

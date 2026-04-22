@@ -1,0 +1,34 @@
+## @file
+#
+#  Copyright (c) 2024, StarFive Technology Co., Ltd. All rights reserved.<BR>
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = BaseEmacPhyYT8531Lib
+  FILE_GUID                      = 11783460-C6D0-4C3A-BADC-64D16D4B1C39
+  MODULE_TYPE                    = BASE
+  VERSION_STRING                 = 1.1
+  LIBRARY_CLASS                  = EmacPhyYT8531Lib
+
+[Sources]
+  EmacPhyYT8531Lib.c
+  EmacPhyYT8531Lib.h
+
+[Packages]
+  MdePkg/MdePkg.dec
+  Silicon/StarFive/StarFive.dec
+
+[LibraryClasses]
+  BaseLib
+  BaseMemoryLib
+  DebugLib
+  S5BaseLib
+  TimerLib
+  # PhyYT8531Lib
+
+[Depex]
+  TRUE

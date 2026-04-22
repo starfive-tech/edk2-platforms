@@ -1,0 +1,29 @@
+## @file  JHB100.dec
+# This Package provides StarFive JHB100 modules and libraries.
+#
+# Copyright (c) 2024, StarFive Technology Co., Ltd. All rights reserved.<BR>
+#
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  DEC_SPECIFICATION              = 0x0001001b
+  PACKAGE_NAME                   = JHB100
+  PACKAGE_UNI_FILE               = JHB100.uni
+  PACKAGE_GUID                   = A4AB6B5E-2F8D-4C3D-9E1B-7F5A6C8D9E0F
+  PACKAGE_VERSION                = 1.0
+
+[Includes]
+
+[LibraryClasses]
+
+[Guids]
+  gStarFiveJHB100PkgTokenSpaceGuid  = {0xA4AB6B5E, 0x2F8D, 0x4C3D, { 0x9E, 0x1B, 0x7F, 0x5A, 0x6C, 0x8D, 0x9E, 0x0F }}
+
+[PcdsFixedAtBuild]
+
+[PcdsFeatureFlag]
+
+[UserExtensions.TianoCore."ExtraFiles"]
+  JHB100PkgExtra.uni

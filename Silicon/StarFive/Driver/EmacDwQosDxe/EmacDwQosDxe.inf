@@ -1,0 +1,57 @@
+## @file
+#
+#  Copyright (c) 2023, StarFive Technology Co., Ltd. All rights reserved.<BR>
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 1.27
+  BASE_NAME                      = EmacDwQosDxe
+  FILE_GUID                      = CF2EE837-6255-475D-8647-CAD2AC933C2B
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 0.1
+  ENTRY_POINT                    = EmacDwQosDxeEntry
+
+[Sources.common]
+  ComponentName.c
+  DriverBinding.c
+  EmacSnpDxe.c
+  EmacSnpDxe.h
+  EmacDwQosDxe.c
+  EmacDwQosDxe.h
+
+[Packages]
+  EmbeddedPkg/EmbeddedPkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  MdePkg/MdePkg.dec
+  NetworkPkg/NetworkPkg.dec
+  Silicon/StarFive/StarFive.dec
+
+[LibraryClasses]
+  BaseLib
+  BaseMemoryLib
+  DebugLib
+  DevicePathLib
+  DmaLib
+  IoLib
+  NetLib
+  S5BaseLib
+  TimerLib
+  UefiDriverEntryPoint
+  UefiLib
+  PhyYT8531Lib
+
+[Protocols]
+  gEfiDevicePathProtocolGuid
+  gEfiDriverBindingProtocolGuid
+  gEdkiiNonDiscoverableDeviceProtocolGuid
+  gEfiSimpleNetworkProtocolGuid
+
+[Guids]
+  gStarFiveEmacNetNonDiscoverableDeviceGuid
+
+[Depex]
+  gEdkiiNonDiscoverableDeviceProtocolGuid
+  # TRUE

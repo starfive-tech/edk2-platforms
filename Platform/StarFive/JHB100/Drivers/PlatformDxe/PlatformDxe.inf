@@ -1,0 +1,51 @@
+
+## @file
+#  StarFive VisionFive 2 platform
+#
+#  Copyright (c) 2024, StarFive Technology Co., Ltd. All rights reserved.<BR>
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 0x0001001B
+  BASE_NAME                      = PlatformDxe
+  FILE_GUID                      = F49BBCA6-3F6D-4E20-871A-14A917DB15C7
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = PlatformDxeEntryPoint
+
+[Sources.common]
+  PfClockReset.h
+  PfRamDisk.h
+  PlatformDxe.c
+
+[Packages]
+  EmbeddedPkg/EmbeddedPkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  MdePkg/MdePkg.dec
+  Silicon/StarFive/StarFive.dec
+  UefiCpuPkg/UefiCpuPkg.dec
+
+[LibraryClasses]
+  BaseMemoryLib
+  DebugLib
+  IoLib
+  NonDiscoverableDeviceRegistrationLib
+  UefiBootManagerLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+
+[Protocols]
+  gFdtClientProtocolGuid
+  gRiscVEfiBootProtocolGuid
+
+[Pcd]
+
+[Guids]
+  gEfiVirtualDiskGuid
+  gStarFiveEmacNetNonDiscoverableDeviceGuid
+
+[Depex]
+  gEfiRamDiskProtocolGuid

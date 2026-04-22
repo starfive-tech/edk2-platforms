@@ -1,0 +1,28 @@
+## @file
+#  Instance of Cache Maintenance Library using Base Library services.
+#
+#  Cache Maintenance Library that uses Base Library services to maintain caches.
+#
+#  Copyright (c) 2024, StarFive Technology Co., Ltd. All rights reserved. <BR>
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = StarFiveBaseLib
+  FILE_GUID                      = A859E08B-BADD-4D49-B73B-5D109DE8220A
+  MODULE_TYPE                    = BASE
+  VERSION_STRING                 = 1.1
+  LIBRARY_CLASS                  = S5BaseLib
+
+[Sources]
+  S5BaseLib.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  Silicon/StarFive/StarFive.dec
+
+[LibraryClasses]
+  BaseLib
